@@ -32,7 +32,7 @@ ___
 ### 📫 Want To Reach Out?
 ___
 
-- My Personal Email <a target="_blank" href="mailto:jumawafuladominic@gmail.com.com">jumawafuladominic@gmail.com</a>
+- My Personal Email <a target="_blank" href="mailto:techsavvydominic3@gmail.com.com">techsavvydominic3@gmail.com</a>
 - My Phone NO <a target="_blank" href="tel:+254729201192">+254 729 201192</a>
 
 <div style="display: flex; justify-content: flex-start; align-items: center;">
